@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Calculator, CheckCircle2, ChevronDown, CircleAlert, FileDown, RotateCcw, Scale } from 'lucide-react'
+import { CheckCircle2, ChevronDown, CircleAlert, FileDown, RotateCcw, Scale } from 'lucide-react'
 import { calculateTaxes, defaultInputs, type CalculatorInputs } from './lib/calculator'
 import './App.css'
 
